@@ -1,7 +1,7 @@
 {
  "site": "https://shavelagever.com",
  "currency": "ILS",
- "count": 82,
+ "count": 84,
  "deals": [
   {
    "id": "2026-11-29-gever-29-1630",
@@ -21,6 +21,44 @@
    "img": "https://shavelagever.com/deals/img/2026-11-29-gever-29-1630.jpg",
    "pid": "1005006860795925",
    "thumb": "https://shavelagever.com/deals/img/sm/2026-11-29-gever-29-1630.webp"
+  },
+  {
+   "id": "2026-11-29-gever-29-1900",
+   "name": "כרטיס איתור לארנק תואם Find My",
+   "tag": "גאדג׳טים",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": null,
+   "il_from": null,
+   "ali": 22.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "98.6% ביקורות חיוביות, יותר מ-3,700 נמכרו.",
+   "warn": "עובד רק עם אייפון (Find My), לא עם אנדרואיד. האיתור נעשה דרך מכשירי אפל שבסביבה, אין בו GPS משלו.",
+   "link": "https://s.click.aliexpress.com/e/_c3bacfLP",
+   "img": "https://shavelagever.com/deals/img/2026-11-29-gever-29-1900.jpg",
+   "pid": "1005010706826407",
+   "thumb": "https://shavelagever.com/deals/img/sm/2026-11-29-gever-29-1900.webp"
+  },
+  {
+   "id": "2026-11-29-gever-29-2130",
+   "name": "מצלמת אבטחה סולארית 2K עם סוללה",
+   "tag": "לבית",
+   "store": "aliexpress",
+   "date": "2026-11-29",
+   "israel": false,
+   "il_text": null,
+   "il_from": null,
+   "ali": 108.0,
+   "ali_note": "מחיר לאפשרות הזולה, בזמן הפרסום",
+   "new_user_price": false,
+   "why": "96.8% ביקורות חיוביות, יותר מ-500 נמכרו. ראיית לילה בצבע ודיבור דו כיווני.",
+   "warn": "עובדת עם WiFi של 2.4GHz בלבד, אז לבדוק שהרשת מגיעה עד המקום. כרטיס זיכרון לא תמיד כלול, לבדוק בעמוד.",
+   "link": "https://s.click.aliexpress.com/e/_c3kqdv7R",
+   "img": "https://shavelagever.com/deals/img/2026-11-29-gever-29-2130.jpg",
+   "pid": "1005009362940913",
+   "thumb": "https://shavelagever.com/deals/img/sm/2026-11-29-gever-29-2130.webp"
   },
   {
    "id": "2026-11-28-gever-28-1900",
@@ -690,7 +728,7 @@
   {
    "id": "2026-11-18-gever-18-5",
    "name": "אקדח עיסוי לשרירים עם 6 ראשים",
-   "tag": "לקראת Black Friday",
+   "tag": "בריאות",
    "store": "aliexpress",
    "date": "2026-11-18",
    "israel": false,
@@ -975,7 +1013,7 @@
   {
    "id": "2026-11-15-gever-15-5",
    "name": "מקלדת מכנית AJAZZ AK820",
-   "tag": "לקראת Black Friday",
+   "tag": "גאדג׳טים",
    "store": "aliexpress",
    "date": "2026-11-15",
    "israel": false,
@@ -994,7 +1032,7 @@
   {
    "id": "2026-11-11-gever-1",
    "name": "מצלמה תרמית TOOLTOP ET14C",
-   "tag": "11.11 · כלים",
+   "tag": "כלים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1013,7 +1051,7 @@
   {
    "id": "2026-11-11-gever-2",
    "name": "שעון חכם AMOLED עם שיחות בבלוטות׳",
-   "tag": "11.11 · גאדג׳טים",
+   "tag": "גאדג׳טים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1032,7 +1070,7 @@
   {
    "id": "2026-11-11-gever-3",
    "name": "רב מודד חכם נטען NJTY T3",
-   "tag": "11.11 · כלים",
+   "tag": "כלים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1051,7 +1089,7 @@
   {
    "id": "2026-11-11-gever-4",
    "name": "אוזניות Baseus EP10 עם ביטול רעשים",
-   "tag": "11.11 · גאדג׳טים",
+   "tag": "גאדג׳טים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
@@ -1070,7 +1108,7 @@
   {
    "id": "2026-11-11-gever-5",
    "name": "מפתח רטיטה אלחוטי עם סוללה",
-   "tag": "⏰ *שעות אחרונות של יום 11.11*",
+   "tag": "כלים",
    "store": "aliexpress",
    "date": "2026-11-11",
    "israel": false,
