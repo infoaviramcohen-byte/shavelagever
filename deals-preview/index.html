@@ -1,0 +1,775 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>כל הדילים | שווה לגבר</title>
+<meta name="description" content="כל הדילים שפרסמנו בקבוצת שווה לגבר: המחיר בארץ מול הדיל שלנו, במקום אחד.">
+<meta name="theme-color" content="#131413"><link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap">
+<style>
+:root{--red:#DB0711;--ink:#171715;--black:#131413;--bg:#F6F5F0;--mute:#63625C}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Rubik,system-ui,sans-serif;direction:rtl}
+.top{background:var(--black);color:#fff;padding:6px 16px;display:flex;align-items:center;gap:12px}
+.top a{display:block;line-height:0}
+.top img{border-radius:50%}
+.top h1{margin:0;flex:1;font-size:19px;font-weight:800;line-height:1.2}
+.top button{width:44px;height:44px;border:0;border-radius:12px;background:#2B2C2A;color:#fff;display:grid;place-items:center;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid #DEDCD2}
+.bar input{display:block;width:calc(100% - 32px);max-width:1088px;margin:10px auto 0;height:46px;border:2px solid var(--ink);border-radius:12px;padding:0 14px;font:500 16px Rubik,sans-serif;background:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;max-width:1120px;margin:0 auto}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #CFCDC2;background:#fff;color:var(--ink);font:700 15px Rubik,sans-serif;white-space:nowrap;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px 16px 0;max-width:1120px;margin:0 auto}
+.card{position:relative;background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:80px}
+.photo{position:relative;aspect-ratio:1;overflow:hidden;background:#fff}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo.crop img{position:absolute;width:194.17%;height:194.17%;max-width:none;left:-47.09%;top:-25.83%}
+.save{position:absolute;bottom:8px;right:8px;background:var(--black);color:#fff;font-size:13px;font-weight:700;padding:5px 9px;border-radius:8px}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{margin:0;font-size:15px;line-height:1.3;font-weight:500;min-height:39px}
+.name a{color:inherit;text-decoration:none}
+.name a::after{content:"";position:absolute;inset:0;z-index:1}
+.price{margin:0;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price b{font-size:26px;line-height:1;font-weight:900;color:var(--red);white-space:nowrap}
+.price s{font-size:14px;color:var(--mute);white-space:nowrap}
+.sim{margin:0;font-size:13px;color:var(--mute)}
+.nu{font-size:12px;font-weight:700;color:var(--ink);background:#ECEAE2;border-radius:6px;padding:2px 6px;white-space:nowrap}
+.proof{margin:0;font-size:13px;line-height:1.45;color:var(--mute)}
+.cta{margin-top:auto;height:42px;border-radius:10px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:700}
+.card details{position:relative;z-index:2;font-size:13px;line-height:1.45}
+.card summary{min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--mute);text-decoration:underline;cursor:pointer;list-style:none}
+.card summary::-webkit-details-marker{display:none}
+.card details p{margin:4px 0 0}
+.card:has(a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.card a:focus-visible{outline:none}
+#hero{padding:14px 16px 0;max-width:520px;margin:0 auto}
+.card.hero{background:var(--black);color:#fff;border-radius:18px}
+.hero .photo{aspect-ratio:auto;height:min(190px,48.7vw)}
+.hero .photo:not(.crop) img{object-fit:contain}
+.hero .photo.crop img{height:auto;top:-52%}
+.hero .save{top:12px;bottom:auto;background:var(--red);font-size:15px;font-weight:800}
+.hero .name{font-size:18px;font-weight:700;min-height:0}
+.hero .price b{color:#fff;font-size:36px}
+.hero .price s,.hero .proof,.hero .sim,.hero summary,.hero details{color:#CFCEC8}
+.hero .cta{height:50px;font-size:18px;font-weight:800}
+#empty{margin:24px 16px;font-size:16px;text-align:center}
+.share{display:grid;place-items:center;height:52px;margin:22px 16px 0;border-radius:12px;background:var(--black);color:#fff;font-size:17px;font-weight:700;text-decoration:none}
+.after{max-width:1120px;margin:0 auto}
+.brands{margin:26px 16px 0}
+.bh{margin:0 0 8px;font:700 16px Rubik,sans-serif;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.bh a{color:var(--ink);font-weight:600;font-size:14px}
+.brow{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.brow::-webkit-scrollbar{display:none}
+.bchip{flex:0 0 auto;background:#fff;border:1.5px solid #CFCDC2;color:var(--ink);text-decoration:none;font:800 15px Rubik,sans-serif;border-radius:12px;padding:10px 14px}
+.join{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;margin:22px 16px 0;border-radius:12px;background:var(--red);color:#fff;text-decoration:none;font:800 17px Rubik,sans-serif}
+.join svg{width:22px;height:22px}
+footer{padding:22px 16px 40px;font-size:13px;line-height:1.55;color:var(--mute)}
+footer p{margin:0}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.share,.join{max-width:420px;margin-inline:auto}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2PR25XFVCK"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-2PR25XFVCK');</script>
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1895010951663413');fbq('track','PageView');
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('[data-join]');if(!a)return;fbq('track','Lead',{content_name:document.title});if(window.gtag)gtag('event','join_tap',{page_title:document.title});window.dataLayer&&dataLayer.push({event:'join_tap',page_title:document.title});
+var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||ev.metaKey||ev.ctrlKey)return;ev.preventDefault();
+/* give the Lead hit time to leave before the phone jumps to the WhatsApp app */setTimeout(function(){location.href=h},350);},true);</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1895010951663413&ev=PageView&noscript=1"/></noscript>
+</head><body>
+<header class="top">
+<a href="/"><img src="/img/logo-138.webp" alt="שווה לגבר" width="56" height="56"></a>
+<h1>כל הדילים במקום אחד</h1>
+<button type="button" id="searchBtn" aria-label="חיפוש מוצר" aria-expanded="false" aria-controls="q"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+</header>
+<div class="bar">
+<input id="q" type="search" placeholder="מה מחפשים?" aria-label="חיפוש מוצר" hidden>
+<div class="chips" role="group" aria-label="קטגוריה"><button type="button" data-f="all" aria-pressed="true">הכל</button><button type="button" data-f="cheap" aria-pressed="false">עד 20 ₪</button><button type="button" data-f="il" aria-pressed="false">נשלח מישראל</button><button type="button" data-f="car" aria-pressed="false">רכב ואופנוע</button><button type="button" data-f="tools" aria-pressed="false">כלי עבודה</button><button type="button" data-f="field" aria-pressed="false">שטח ומנגל</button><button type="button" data-f="care" aria-pressed="false">טיפוח וכושר</button><button type="button" data-f="gadget" aria-pressed="false">גאדג׳טים ולבית</button></div>
+</div>
+<section id="hero"><article class="card hero" data-t="לרכב" data-g="car" data-il="" data-price="216" data-q="מצלמת דרך כפולה ddpai n1 dual לרכב ddpai dash cam  n1 dual front &amp; rear recording nightvis 1296p dash cam recorder car dvr   app control">
+<div class="photo"><img src="/deals/img/p/1005006291767331.webp" alt="" width="480" height="480"><span class="save">חוסכים 364 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3OApeYp" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת דרך כפולה DDPAI N1 Dual">מצלמת דרך כפולה DDPAI N1 Dual</a></h2>
+<p class="price"><b>216 ₪</b> <s>580 ₪</s></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 96.7% ביקורות חיוביות, יותר מ-3,600 נמכרו, מצלמה קדמית ואחורית שמתעדות כל נסיעה, עם ראיית לילה ושליטה מהאפליקציה</p><p>⚠️ שימו לב: כרטיס זיכרון לא תמיד כלול, לבדוק בעמוד. הכבל למצלמה האחורית עובר בתוך הרכב, ההתקנה לוקחת קצת זמן.</p></details>
+</div></article></section>
+<main class="grid" id="grid"><article class="card" id="d-1005006860795925" data-t="לארגז הכלים" data-g="tools" data-il="" data-price="116" data-q="סט מפתחות רצ׳ט עם ראש מתקפל לארגז הכלים ratcheting combination wrench set, 6-22mm metric flex head ratcheting wrench, chrome vanadium steel spanner with bag">
+<div class="photo"><img src="/deals/img/p/1005006860795925.webp" alt="" width="480" height="480"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c45CB87F" target="_blank" rel="sponsored nofollow noopener" data-deal="סט מפתחות רצ׳ט עם ראש מתקפל">סט מפתחות רצ׳ט עם ראש מתקפל</a></h2>
+<p class="price"><b>116 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-1,700 נמכרו. פלדת כרום ונדיום.</p><p>⚠️ המחיר לאפשרות הזולה, לבדוק בעמוד כמה מפתחות יש בה ואם הנרתיק כלול.</p></details>
+</div></article><article class="card" id="d-1005010706826407" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="21" data-q="כרטיס איתור לארנק תואם find my גאדג׳טים jsptec security bluetooth tag based on ios find my app anti-lose tracker sound locate message reminder alarm key finder ios">
+<div class="photo"><img src="/deals/img/p/1005010706826407.webp" alt="" width="480" height="480"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3bacfLP" target="_blank" rel="sponsored nofollow noopener" data-deal="כרטיס איתור לארנק תואם Find My">כרטיס איתור לארנק תואם Find My</a></h2>
+<p class="price"><b>21 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98.6% ביקורות חיוביות, יותר מ-3,700 נמכרו.</p><p>⚠️ עובד רק עם אייפון (Find My), לא עם אנדרואיד. האיתור נעשה דרך מכשירי אפל שבסביבה, אין בו GPS משלו.</p></details>
+</div></article><article class="card" id="d-1005009362940913" data-t="לבית" data-g="gadget" data-il="" data-price="116" data-q="מצלמת אבטחה סולארית 2k עם סוללה לבית anran 2k solar camera built-in battery 3mp 2.4g wifi security camera flood lights free basic cloud storage color night vision">
+<div class="photo"><img src="/deals/img/p/1005009362940913.webp" alt="" width="480" height="480"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3kqdv7R" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת אבטחה סולארית 2K עם סוללה">מצלמת אבטחה סולארית 2K עם סוללה</a></h2>
+<p class="price"><b>116 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 96.8% ביקורות חיוביות, יותר מ-500 נמכרו. ראיית לילה בצבע ודיבור דו כיווני.</p><p>⚠️ עובדת עם WiFi של 2.4GHz בלבד, אז לבדוק שהרשת מגיעה עד המקום. כרטיס זיכרון לא תמיד כלול, לבדוק בעמוד.</p></details>
+</div></article><article class="card" id="d-1005008131266839" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="109" data-q="חצובת טלפון עם מעקב פנים ושלט גאדג׳טים 1630mm/64in c17 tripod selfie stick 360° auto rotation shooting quadruped phone stand face track bluetooth remote control tripie">
+<div class="photo"><img src="/deals/img/p/1005008131266839.webp" alt="" width="480" height="480"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2xT8oJ7" target="_blank" rel="sponsored nofollow noopener" data-deal="חצובת טלפון עם מעקב פנים ושלט">חצובת טלפון עם מעקב פנים ושלט</a></h2>
+<p class="price"><b>109 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 95.3% ביקורות חיוביות, יותר מ-600 נמכרו.</p><p>⚠️ מעקב הפנים עובד רק במצב שלה. בוחרים בעמוד את האפשרות, יש גם עם תאורה.</p></details>
+</div></article><article class="card" id="d-1005006863907205" data-t="כלי עבודה" data-g="tools" data-il="" data-price="93" data-q="סט מברגים חשמליים מדויקים 68 ב-1 כלי עבודה 68 in 1 electric screwdriver set 5 torque settings precision power tool magnetic screw driver bits for iphone glasses watch pc">
+<div class="photo"><img src="/deals/img/p/1005006863907205.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4K1oGjj" target="_blank" rel="sponsored nofollow noopener" data-deal="סט מברגים חשמליים מדויקים 68 ב-1">סט מברגים חשמליים מדויקים 68 ב-1</a></h2>
+<p class="price"><b>93 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-4,300 נמכרו.</p><p>⚠️ מיועד לברגים קטנים ואלקטרוניקה, לא להרכבת רהיטים.</p></details>
+</div></article><article class="card" id="d-1005007432495660" data-t="לשטח" data-g="field" data-il="" data-price="21" data-q="פנס ראש נטען עם חיישן תנועה לשטח sensor headlamp led head flashlight rechargeable headlight head torch built-in battery 5 lighting modes fishing camping lantern">
+<div class="photo"><img src="/deals/img/p/1005007432495660.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4qzFhcv" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס ראש נטען עם חיישן תנועה">פנס ראש נטען עם חיישן תנועה</a></h2>
+<p class="price"><b>21 ₪</b></p><p class="sim">דומה בארץ: 36 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 94.8% ביקורות חיוביות, יותר מ-2,900 נמכרו.</p><p>⚠️ המחיר לפנס אחד, לבדוק בעמוד שבוחרים יחידה ולא מארז.</p></details>
+</div></article><article class="card" id="d-1005006665031578" data-t="לרכב" data-g="car" data-il="" data-price="184" data-q="מצלמת דרך 70mai a410 neo עם gps לרכב 【new】70mai dash cam a410 neo 1440p hdr dual-channel built-in gps f/1.6 supercapacitor wi-fi 6 24h parking car dvr 70mai a410 neo">
+<div class="photo"><img src="/deals/img/p/1005006665031578.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4VNCGfn" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת דרך 70mai A410 Neo עם GPS">מצלמת דרך 70mai A410 Neo עם GPS</a></h2>
+<p class="price"><b>184 ₪</b></p><p class="sim">דומה בארץ: 421 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 97.6% ביקורות חיוביות, יותר מ-1,300 נמכרו, צילום 1440P עם HDR ו-GPS מובנה ששומר מהירות ומסלול לכל סרטון</p><p>⚠️ שימו לב: המחיר לגרסה עם מצלמה קדמית בלבד, הדו-כיוונית יקרה יותר. בלי כרטיס זיכרון, קונים בנפרד.</p></details>
+</div></article><article class="card" id="d-1005010088946565" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="83" data-q="שעון חכם עם שיחות בלוטות׳ גאדג׳טים 2026 new nfc bluetooth call smart watch 8 mini gps navigation ip68 waterproof heart rate monitoring smartwatch men women">
+<div class="photo"><img src="/deals/img/p/1005010088946565.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4PBLKSp" target="_blank" rel="sponsored nofollow noopener" data-deal="שעון חכם עם שיחות בלוטות׳">שעון חכם עם שיחות בלוטות׳</a></h2>
+<p class="price"><b>83 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-1,500 נמכרו.</p><p>⚠️ מדידות הבריאות בשעון כזה הן הערכה, לא מכשיר רפואי. לבדוק שהאפליקציה תומכת בטלפון שלכם.</p></details>
+</div></article><article class="card" id="d-1005006794603749" data-t="כלי עבודה" data-g="tools" data-il="" data-price="73" data-q="מולטימטר דיגיטלי חכם bside כלי עבודה bside professional digital multimeter smart 9999 emf multitester dc ac voltage capacitor ohm diode live electric tester usb char">
+<div class="photo"><img src="/deals/img/p/1005006794603749.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3sBaw7x" target="_blank" rel="sponsored nofollow noopener" data-deal="מולטימטר דיגיטלי חכם BSIDE">מולטימטר דיגיטלי חכם BSIDE</a></h2>
+<p class="price"><b>73 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 96.1% ביקורות חיוביות, יותר מ-1,500 נמכרו. נטען ב-USB.</p><p>⚠️ חשמל ביתי מסוכן. למדידות פשוטות בבית, לא לפתוח לוח חשמל בלי חשמלאי.</p></details>
+</div></article><article class="card" id="d-1005007010529209" data-t="טיפוח" data-g="care" data-il="" data-price="75" data-q="מכונת תספורת נטענת kemei km-2293 טיפוח kemei km-2293 hair cutting machine professional rechargeable barber hair clippers electric hair trimmers cordless for men">
+<div class="photo"><img src="/deals/img/p/1005007010529209.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3ERWBzF" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת תספורת נטענת Kemei KM-2293">מכונת תספורת נטענת Kemei KM-2293</a></h2>
+<p class="price"><b>75 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-500 נמכרו.</p><p>⚠️ מתחילים מהמסרק הארוך ויורדים לאט. לא מתאים לגילוח חלק.</p></details>
+</div></article><article class="card" id="d-1005010706645726" data-t="כלי עבודה" data-g="tools" data-il="" data-price="167" data-q="מברגה חשמלית worx wx242 עם 30 ביטים כלי עבודה worx 30 bit sets power tools wx242 electrical screwdriver set smart cordless drill screwdrivers usb rechargeable set home repair">
+<div class="photo"><img src="/deals/img/p/1005010706645726.webp" alt="" width="480" height="480" loading="lazy"><span class="save">חוסכים 192 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c42FvdI1" target="_blank" rel="sponsored nofollow noopener" data-deal="מברגה חשמלית WORX WX242 עם 30 ביטים">מברגה חשמלית WORX WX242 עם 30 ביטים</a></h2>
+<p class="price"><b>167 ₪</b> <s>359 ₪</s></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98.5% ביקורות חיוביות, יותר מ-3,600 נמכרו, מברגה קטנה ונטענת, חשמלית או ידנית, לכל הרכבה בבית בלי לשלוף את המקדחה הגדולה</p><p>⚠️ שימו לב: 4V בלבד, מיועדת לברגים והרכבות ולא לקידוח בקיר. נטענת ב-USB-C.</p></details>
+</div></article><article class="card" id="d-1005007476545824" data-t="בריאות" data-g="care" data-il="" data-price="69" data-q="אקדח עיסוי 99 מהירויות בריאות 99 speed professional muscle massage gun massager massager for neck and back massage instrument dropshipping fitness equipment">
+<div class="photo"><img src="/deals/img/p/1005007476545824.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3K5g1qd" target="_blank" rel="sponsored nofollow noopener" data-deal="אקדח עיסוי 99 מהירויות">אקדח עיסוי 99 מהירויות</a></h2>
+<p class="price"><b>69 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-2,300 נמכרו.</p><p>⚠️ לא משתמשים על הצוואר מקדימה, על עצמות או על פציעה. המארז עם התיק לפי האפשרות בעמוד.</p></details>
+</div></article><article class="card" id="d-1005007636405584" data-t="כלי עבודה" data-g="tools" data-il="" data-price="196" data-q="פלס לייזר ירוק 16 קווים hgline כלי עבודה hgline professional 4d 16 lines laser level app remote control 360° horizontal vertical cross laser level with power display">
+<div class="photo"><img src="/deals/img/p/1005007636405584.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3el7g7F" target="_blank" rel="sponsored nofollow noopener" data-deal="פלס לייזר ירוק 16 קווים HGLINE">פלס לייזר ירוק 16 קווים HGLINE</a></h2>
+<p class="price"><b>196 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 96.7% ביקורות חיוביות. עם שלט.</p><p>⚠️ נמכרו רק כ-220. המחיר לאפשרות הזולה, לבדוק בעמוד כמה סוללות כלולות.</p></details>
+</div></article><article class="card" id="d-1005007857255208" data-t="לרכב" data-g="car" data-il="" data-price="113" data-q="שואב אבק אלחוטי לרכב cenrr לרכב cenrr 998000pa car vacuum cleaner powerful portable handheld vacuum cleaner for car wireless cleaner robot car accessories">
+<div class="photo"><img src="/deals/img/p/1005007857255208.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3Xa8L5F" target="_blank" rel="sponsored nofollow noopener" data-deal="שואב אבק אלחוטי לרכב Cenrr">שואב אבק אלחוטי לרכב Cenrr</a></h2>
+<p class="price"><b>113 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-7,800 נמכרו.</p><p>⚠️ המספרים של עוצמת השאיבה בעמוד מוגזמים. זה שואב קטן לניקוי מהיר, לא תחליף לשטיפת רכב.</p></details>
+</div></article><article class="card" id="d-1005006291767331" data-hero="1" data-t="לרכב" data-g="car" data-il="" data-price="216" data-q="מצלמת דרך כפולה ddpai n1 dual לרכב ddpai dash cam  n1 dual front &amp; rear recording nightvis 1296p dash cam recorder car dvr   app control">
+<div class="photo"><img src="/deals/img/p/1005006291767331.webp" alt="" width="480" height="480" loading="lazy"><span class="save">חוסכים 364 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3OApeYp" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת דרך כפולה DDPAI N1 Dual">מצלמת דרך כפולה DDPAI N1 Dual</a></h2>
+<p class="price"><b>216 ₪</b> <s>580 ₪</s></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 96.7% ביקורות חיוביות, יותר מ-3,600 נמכרו, מצלמה קדמית ואחורית שמתעדות כל נסיעה, עם ראיית לילה ושליטה מהאפליקציה</p><p>⚠️ שימו לב: כרטיס זיכרון לא תמיד כלול, לבדוק בעמוד. הכבל למצלמה האחורית עובר בתוך הרכב, ההתקנה לוקחת קצת זמן.</p></details>
+</div></article><article class="card" id="d-1005006861147110" data-t="כלי עבודה" data-g="tools" data-il="" data-price="51" data-q="מד מרחק לייזר מיני 30 מטר כלי עבודה pracmanu 30m mini laser distance meter high precision digital laser rangefinder usb rechargeale construction tool">
+<div class="photo"><img src="/deals/img/p/1005006861147110.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3ke1Icd" target="_blank" rel="sponsored nofollow noopener" data-deal="מד מרחק לייזר מיני 30 מטר">מד מרחק לייזר מיני 30 מטר</a></h2>
+<p class="price"><b>51 ₪</b></p><p class="sim">דומה בארץ: 148 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-1,100 נמכרו. נטען ב-USB.</p><p>⚠️ בשמש חזקה בחוץ הנקודה פחות נראית, הכי טוב בתוך הבית.</p></details>
+</div></article><article class="card" id="d-1005010487385378" data-t="לרכב" data-g="car" data-il="" data-price="150" data-q="משאבת אוויר נטענת mijia לרכב new mijia portable air pump 2000mah 240g 150psi electric air compressor tire pressure detection multitool cordless tire inflator">
+<div class="photo"><img src="/deals/img/p/1005010487385378.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4cDeUWD" target="_blank" rel="sponsored nofollow noopener" data-deal="משאבת אוויר נטענת Mijia">משאבת אוויר נטענת Mijia</a></h2>
+<p class="price"><b>150 ₪</b></p><p class="sim">דומה בארץ: 173 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-1,400 נמכרו. עד 150psi.</p><p>⚠️ סוללה קטנה (2000mAh), מתאימה להשלמת אוויר ולא לניפוח כמה צמיגים ריקים ברצף.</p></details>
+</div></article><article class="card" id="d-1005010609028534" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="85" data-q="מפוח אוויר טורבו נטען גאדג׳טים powerful air blower 110000rpm 4 gear adjustable turbo jet blower with led light battery display cordless compressed air duster">
+<div class="photo"><img src="/deals/img/p/1005010609028534.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3HN3Vd7" target="_blank" rel="sponsored nofollow noopener" data-deal="מפוח אוויר טורבו נטען">מפוח אוויר טורבו נטען</a></h2>
+<p class="price"><b>85 ₪</b></p><p class="sim">דומה בארץ: 129 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ 95.3% ביקורות חיוביות, יותר מ-9,000 נמכרו. מסך שמראה את הסוללה.</p><p>⚠️ חזק ורועש, לא מכוונים לפנים. בוחרים בעמוד את האפשרות עם הראשים שרוצים.</p></details>
+</div></article><article class="card" id="d-1005011823039144" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="49" data-q="מנעול טביעת אצבע מיני גאדג׳טים mini smart fingerprint lock biometric keyless thumbprint padlock school gym locker small rechargeable electronic locks">
+<div class="photo"><img src="/deals/img/p/1005011823039144.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3QQh4az" target="_blank" rel="sponsored nofollow noopener" data-deal="מנעול טביעת אצבע מיני">מנעול טביעת אצבע מיני</a></h2>
+<p class="price"><b>49 ₪</b></p><p class="sim">דומה בארץ: 98 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, פותחים בנגיעת אצבע, בלי מפתח ובלי קוד, לארונית, לתיק או לארגז כלים</p><p>⚠️ שימו לב: נמכרו רק כ-260. זה מנעול קטן לנוחות, לא לאבטחה רצינית. נטען ב-USB-C.</p></details>
+</div></article><article class="card" id="d-1005010706574985" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="52" data-q="אוזניות baseus ep10 עם ביטול רעשים גאדג׳טים baseus bass ep10 nc -43db noise cancelling anc true wireless earbuds bluetooth 6.0 in-ear wireless earphones 4-mics enc ear buds">
+<div class="photo"><img src="/deals/img/p/1005010706574985.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3lQjMsv" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות Baseus EP10 עם ביטול רעשים">אוזניות Baseus EP10 עם ביטול רעשים</a></h2>
+<p class="price"><b>52 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-19,900 נמכרו, ביטול רעשים עד 43dB, עד 41 שעות עם הקופסה, מיקרופונים לשיחות</p><p>⚠️ שימו לב: המחיר לצבע הזול. זה ביטול רעשים של אוזניות זולות, לא ברמה של אוזניות פרימיום.</p></details>
+</div></article><article class="card" id="d-1005013255497786" data-t="לדייגים" data-g="field" data-il="" data-price="42" data-q="סליל דיג מתכת קל עם ידית מתחלפת לדייגים professional ultra light 1000~7000 5.2:1 gear ratio,26lb max drag cnc metal spool spinning fishing reel for freshwater saltwater">
+<div class="photo"><img src="/deals/img/p/1005013255497786.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3Mnzv1J" target="_blank" rel="sponsored nofollow noopener" data-deal="סליל דיג מתכת קל עם ידית מתחלפת">סליל דיג מתכת קל עם ידית מתחלפת</a></h2>
+<p class="price"><b>42 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,500 נמכרו, גוף מתכת קל וידית שעוברת לצד ימין או שמאל, לדיג מהחוף ומהמזח</p><p>⚠️ שימו לב: בוחרים גודל סליל לפי החכה בעמוד. החוט לא כלול.</p></details>
+</div></article><article class="card" id="d-1005010806381667" data-t="לרכב" data-g="car" data-il="" data-price="100" data-q="מתאם carplay ו-android auto אלחוטי carlinkit לרכב carlinkit 5.0 c2air wireless adapter wireless carplay android auto plug &amp;play 2.4ghz&amp;5.8ghz wifi bt auto connection for oem cars">
+<div class="photo"><img src="/deals/img/p/1005010806381667.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3iHXUfJ" target="_blank" rel="sponsored nofollow noopener" data-deal="מתאם CarPlay ו-Android Auto אלחוטי CarlinKit">מתאם CarPlay ו-Android Auto אלחוטי CarlinKit</a></h2>
+<p class="price"><b>100 ₪</b></p><p class="sim">דומה בארץ: 209 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,500 נמכרו, נכנסים לרכב והטלפון מתחבר למסך לבד, בלי כבל</p><p>⚠️ שימו לב: עובד רק ברכב שכבר יש בו CarPlay או Android Auto בכבל. לבדוק את התאימות לרכב בעמוד.</p></details>
+</div></article><article class="card" id="d-1005007604152000" data-t="למנגל" data-g="field" data-il="" data-price="89" data-q="מדחום בשר אלחוטי thermopro tp08c למנגל thermopro tp-08c dual probe backlight 150m wireless bbq grill food meat thermometer for kitchen cooking">
+<div class="photo"><img src="/deals/img/p/1005007604152000.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3mQt8yp" target="_blank" rel="sponsored nofollow noopener" data-deal="מדחום בשר אלחוטי ThermoPro TP08C">מדחום בשר אלחוטי ThermoPro TP08C</a></h2>
+<p class="price"><b>89 ₪</b></p><p class="sim">דומה בארץ: 330 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-800 נמכרו, שני חיישנים ושלט שמראה את הטמפרטורה מרחוק, אז לא צריך לעמוד ליד המנגל</p><p>⚠️ שימו לב: עובד על סוללות AAA. לבדוק באתר אם הסוללות כלולות.</p></details>
+</div></article><article class="card" id="d-1005007097121432" data-t="לחורף" data-g="field" data-il="" data-price="41" data-q="מטריה אוטומטית דו שכבתית עמידה ברוח לחורף windproof double layer fully automatic resistant umbrella">
+<div class="photo"><img src="/deals/img/p/1005007097121432.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3Qo3Dy9" target="_blank" rel="sponsored nofollow noopener" data-deal="מטריה אוטומטית דו שכבתית עמידה ברוח">מטריה אוטומטית דו שכבתית עמידה ברוח</a></h2>
+<p class="price"><b>41 ₪</b></p><p class="sim">דומה בארץ: 78 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-5,300 נמכרו, נפתחת ונסגרת בלחיצה, עם כיפה כפולה שלא מתהפכת ברוח חזקה</p><p>⚠️ שימו לב: מתקפלת אבל לא מהקטנות, לבדוק את האורך המקופל בתמונות.</p></details>
+</div></article><article class="card" id="d-1005012594270344" data-t="לשטח" data-g="field" data-il="" data-price="26" data-q="פנס קמפינג led נטען עם מגנט לשטח led camping lantern 4000mah 500lm type c rechargeable magnetic work light stepless dimming 4 color modes portable emergency lamp">
+<div class="photo"><img src="/deals/img/p/1005012594270344.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3CLAzU5" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס קמפינג LED נטען עם מגנט">פנס קמפינג LED נטען עם מגנט</a></h2>
+<p class="price"><b>26 ₪</b></p><p class="sim">דומה בארץ: 38 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-10,500 נמכרו, 500 לומן ו-4 גווני אור, נתלה בוו או נצמד במגנט, סוללה 4000mAh</p><p>⚠️ שימו לב: ההפרש מהמחיר בארץ לא גדול. נטען ב-USB-C, לבדוק אם הכבל כלול.</p></details>
+</div></article><article class="card" id="d-1005006997675117" data-t="טיפוח" data-g="care" data-il="" data-price="44" data-q="מכונת זקן t להב נטענת vgr טיפוח vgr 071 hair trimmer professional hair clipper rechargeable hair cutting machine t-blade cordless portable trimmer for men">
+<div class="photo"><img src="/deals/img/p/1005006997675117.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c34WeuRB" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת זקן T להב נטענת VGR">מכונת זקן T להב נטענת VGR</a></h2>
+<p class="price"><b>44 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,500 נמכרו, קווים חדים לזקן ולעורף בבית, עם מסרקים במידות שונות</p><p>⚠️ שימו לב: להב T חשוף לקווים מדויקים, עובדים לאט ליד העור.</p></details>
+</div></article><article class="card" id="d-1005012474903432" data-t="מתנה לחנוכה" data-g="gadget" data-il="" data-price="122" data-q="שעון חכם שטח עם פנס מתנה לחנוכה new 1400mah big battery smart watch men outdoor gps flashlight ip68 waterproof bluetooth call amoled military sports smartwatch">
+<div class="photo"><img src="/deals/img/p/1005012474903432.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c39m4iKV" target="_blank" rel="sponsored nofollow noopener" data-deal="שעון חכם שטח עם פנס">שעון חכם שטח עם פנס</a></h2>
+<p class="price"><b>122 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,800 נמכרו, סוללה גדולה, פנס מובנה, מסך AMOLED ושיחות בלוטות׳ מהיד</p><p>⚠️ שימו לב: עמידות למים לשחייה רגילה, לא לצלילה. ה-GPS והנתונים הם להערכה.</p></details>
+</div></article><article class="card" id="d-1005008715888214" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="100" data-q="טבעת חכמה למעקב שינה ודופק גאדג׳טים uhoofit r10 smart ring with charging dock men women health sleep heart rate monitoring ip68 &amp; 5atm waterproof multi-sport mode">
+<div class="photo"><img src="/deals/img/p/1005008715888214.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4MBfuE5" target="_blank" rel="sponsored nofollow noopener" data-deal="טבעת חכמה למעקב שינה ודופק">טבעת חכמה למעקב שינה ודופק</a></h2>
+<p class="price"><b>100 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,500 נמכרו, מודדת שינה, דופק וצעדים בלי שעון על היד, עמידה במים</p><p>⚠️ שימו לב: בוחרים מידה לפי טבלת הקוטר בעמוד לפני שמזמינים. הנתונים הם להערכה, לא מכשיר רפואי.</p></details>
+</div></article><article class="card" id="d-1005006727564953" data-t="לרכב" data-g="car" data-il="" data-price="80" data-q="שואב אבק אלחוטי לרכב לרכב wireless car vacuum cleaner strong cordless cleaner suction handheld auto vacuum home&amp;car dual use minivacuum cleaner appliance">
+<div class="photo"><img src="/deals/img/p/1005006727564953.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c45jJ4JP" target="_blank" rel="sponsored nofollow noopener" data-deal="שואב אבק אלחוטי לרכב">שואב אבק אלחוטי לרכב</a></h2>
+<p class="price"><b>80 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-700 נמכרו, שואב פירורים וחול מהמושבים בלי כבל, נטען וקטן לתא המטען</p><p>⚠️ שימו לב: שואב ידני לרכב ולשולחן, לא תחליף לשואב בית.</p></details>
+</div></article><article class="card" id="d-1005012588795607" data-t="לאופנוע" data-g="car" data-il="" data-price="172" data-q="מצלמת דרך כפולה לאופנוע 2k לאופנוע 2k motorcycle dvr dual 1080p wifi front &amp; rear waterproof camera recorder motorbike dashcam black box dual-lens waterproof">
+<div class="photo"><img src="/deals/img/p/1005012588795607.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2RZ44CD" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת דרך כפולה לאופנוע 2K">מצלמת דרך כפולה לאופנוע 2K</a></h2>
+<p class="price"><b>172 ₪</b></p><p class="sim">דומה בארץ: 499 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-600 נמכרו, מקליטה קדימה ואחורה ביחד, עמידה במים ונשלטת מהטלפון ב-WiFi</p><p>⚠️ שימו לב: נמכרו כ-600. התקנה לחשמל של האופנוע, אם לא מכירים, עדיף אצל חשמלאי רכב. כרטיס זיכרון לבדוק אם כלול.</p></details>
+</div></article><article class="card" id="d-1005012013924805" data-t="לשטח" data-g="field" data-il="" data-price="29" data-q="פנס טקטי נטען עם זום לשטח super bright led flashlight rechargeable zoomable digital display tactical light waterproof camping outdoor handheld spotlight">
+<div class="photo"><img src="/deals/img/p/1005012013924805.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3hVatDX" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס טקטי נטען עם זום">פנס טקטי נטען עם זום</a></h2>
+<p class="price"><b>29 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,200 נמכרו, מסובבים את הראש ועוברים מאור רחב לאלומה רחוקה, עם תצוגת סוללה</p><p>⚠️ שימו לב: נטען בכבל, לבדוק בעמוד מה כלול. מהבהב חזק, לא מכוונים לעיניים.</p></details>
+</div></article><article class="card" id="d-1005010043909865" data-t="כלים" data-g="tools" data-il="" data-price="42" data-q="מד מרחק לייזר מיני נטען כלים mini laser rangefinder 30m high precision measurement laser distance 24g usb rechargeable handheld distance meter smart portable">
+<div class="photo"><img src="/deals/img/p/1005010043909865.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c44Rohvr" target="_blank" rel="sponsored nofollow noopener" data-deal="מד מרחק לייזר מיני נטען">מד מרחק לייזר מיני נטען</a></h2>
+<p class="price"><b>42 ₪</b></p><p class="sim">דומה בארץ: 148 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,300 נמכרו, מודדים חדר או קיר בלחיצה, בלי סרט מדידה ובלי עוד יד שתחזיק, שוקל 25 גרם</p><p>⚠️ שימו לב: הטווח הכתוב, 30 מטר, הוא בתוך הבית, באור שמש חזק בחוץ הוא קצר יותר.</p></details>
+</div></article><article class="card" id="d-1005008818655550" data-t="כלים" data-g="tools" data-il="" data-price="52" data-q="מולטימטר חכם נטען עם מסך צבעוני כלים njty t3 smart digital multimeter type-c charging auto-ranging 4000 counts ultra-thin ncv live wire color display multimeter tool">
+<div class="photo"><img src="/deals/img/p/1005008818655550.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4NbyrMd" target="_blank" rel="sponsored nofollow noopener" data-deal="מולטימטר חכם נטען עם מסך צבעוני">מולטימטר חכם נטען עם מסך צבעוני</a></h2>
+<p class="price"><b>52 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 95.3% ביקורות חיוביות, יותר מ-6,900 נמכרו, מזהה לבד מה מודדים, עם גלאי מתח בלי מגע ופנס, נטען ב-USB-C</p><p>⚠️ שימו לב: הדירוג נמוך מרוב הדילים שלנו. עבודה על לוח חשמל רק לחשמלאי מוסמך.</p></details>
+</div></article><article class="card" id="d-1005010439429295" data-t="בריאות" data-g="care" data-il="" data-price="60" data-q="אקדח עיסוי לשרירים עם 6 ראשים בריאות electric percussion massage gun deep tissue body massager for neck back shoulder - fitness muscle relaxation tool">
+<div class="photo"><img src="/deals/img/p/1005010439429295.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3jzHFPT" target="_blank" rel="sponsored nofollow noopener" data-deal="אקדח עיסוי לשרירים עם 6 ראשים">אקדח עיסוי לשרירים עם 6 ראשים</a></h2>
+<p class="price"><b>60 ₪</b></p><p class="sim">דומה בארץ: 249 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-700 נמכרו, משחרר שרירים תפוסים אחרי אימון או יום עבודה, עם תצוגת עוצמה</p><p>⚠️ שימו לב: לא מעסים על עצמות, צוואר קדמי או פציעה טרייה.</p></details>
+</div></article><article class="card" id="d-1005007731920054" data-t="לרכב" data-g="car" data-il="" data-price="160" data-q="מכונת פוליש אלחוטית לרכב gisam לרכב gisam 9gear digital display cordless car polisher electric polisher auto car waxing polishing machine for makita 18v battery pin">
+<div class="photo"><img src="/deals/img/p/1005007731920054.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c45HuFR5" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת פוליש אלחוטית לרכב Gisam">מכונת פוליש אלחוטית לרכב Gisam</a></h2>
+<p class="price"><b>160 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 94.7% ביקורות חיוביות, יותר מ-700 נמכרו, 8 מהירויות ומסך דיגיטלי, תנועה אקסצנטרית שפחות שורפת צבע</p><p>⚠️ שימו לב: 94.7% ביקורות חיוביות. המחיר לאפשרות הזולה, לבדוק בעמוד כמה סוללות ומטען כלולים.</p></details>
+</div></article><article class="card" id="d-1005007476698670" data-t="דיג" data-g="field" data-il="" data-price="19" data-q="חכה טלסקופית josby מקרבון דיג josby carbon fiber spinning fishing rod telescopic mini pole 3m 2.7m 2.4m 2.1m 1.8m 1.5m fish gear tackle high quality">
+<div class="photo"><img src="/deals/img/p/1005007476698670.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2ziIa1N" target="_blank" rel="sponsored nofollow noopener" data-deal="חכה טלסקופית JOSBY מקרבון">חכה טלסקופית JOSBY מקרבון</a></h2>
+<p class="price"><b>19 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,700 נמכרו, נסגרת לגודל קטן, נכנסת לתיק או לתא המטען</p><p>⚠️ שימו לב: המחיר לאורך הקצר. חכה בלבד, בלי סליל וחוט.</p></details>
+</div></article><article class="card" id="d-1005007345110784" data-t="בריאות" data-g="care" data-il="" data-price="115" data-q="חגורת עיסוי מחממת לכתף בריאות cordless shoulder massager, heated neck wrap 3 vibration modes touch screen rechargeable for office desk wfh travel elderly">
+<div class="photo"><img src="/deals/img/p/1005007345110784.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3aQObvZ" target="_blank" rel="sponsored nofollow noopener" data-deal="חגורת עיסוי מחממת לכתף">חגורת עיסוי מחממת לכתף</a></h2>
+<p class="price"><b>115 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, חום ורטט עם שלט, נטענת ומתאימה גם לעבודה מול מחשב</p><p>⚠️ שימו לב: לא מחליפה טיפול. לא להירדם איתה כשהחימום פועל.</p></details>
+</div></article><article class="card" id="d-1005006996387332" data-t="לרכב" data-g="car" data-il="" data-price="12" data-q="מחזיק טלפון מגנטי לרכב topk לרכב topk magnetic car phone mount in car phone holder air vent magnetic, 6 n52 magnets universal mobile phone holders for iphone 15">
+<div class="photo"><img src="/deals/img/p/1005006996387332.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3dOz203" target="_blank" rel="sponsored nofollow noopener" data-deal="מחזיק טלפון מגנטי לרכב TOPK">מחזיק טלפון מגנטי לרכב TOPK</a></h2>
+<p class="price"><b>12 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-6,900 נמכרו, 6 מגנטים N52, מתחבר לפתח המזגן בוו מתכת ולא נופל בבורות</p><p>⚠️ שימו לב: לאייפון בלי MagSafe או לאנדרואיד מדביקים את הלוחית המצורפת.</p></details>
+</div></article><article class="card" id="d-1005005705251081" data-t="סידור" data-g="gadget" data-il="" data-price="4" data-q="קליפסים דביקים לכבלים סידור cable organizer clips wire winder holder cord protector usb cable management adhesive hooks desk clamp for car earphone mouse">
+<div class="photo"><img src="/deals/img/p/1005005705251081.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4VyHGKP" target="_blank" rel="sponsored nofollow noopener" data-deal="קליפסים דביקים לכבלים">קליפסים דביקים לכבלים</a></h2>
+<p class="price"><b>4 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 95.1% ביקורות חיוביות, יותר מ-4,400 נמכרו, הכבלים לא נופלים מאחורי השולחן ולא מתבלגנים ברכב</p><p>⚠️ שימו לב: מדביקים על משטח חלק ונקי. המחיר לחבילה הקטנה, לבדוק כמות בעמוד.</p></details>
+</div></article><article class="card" id="d-1005005505733543" data-t="טיפוח" data-g="care" data-il="" data-price="46" data-q="מכונת תספורת וזקן t-blade נטענת טיפוח powerful professional hair trimmer men 0 mm t blade electric clipper rechargeable barber haircut machine beard trimmer shaver">
+<div class="photo"><img src="/deals/img/p/1005005505733543.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4LLZa3D" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת תספורת וזקן T-Blade נטענת">מכונת תספורת וזקן T-Blade נטענת</a></h2>
+<p class="price"><b>46 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 95.7% ביקורות חיוביות, יותר מ-2,500 נמכרו, להב T לקווים חדים בזקן ובעורף, נטענת ב-USB</p><p>⚠️ שימו לב: 95.7% ביקורות חיוביות. מתאימה לסידור קווים, לא לתספורת מלאה של שיער ארוך.</p></details>
+</div></article><article class="card" id="d-1005009205371232" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="110" data-q="סוללת גיבוי מגנטית qi2 לאייפון גאדג׳טים magnetic wireless powerbank qi 2.1 usb-c fast charging external battery for iphone 12-17 pro airpods watch xiaomi 10000mah">
+<div class="photo"><img src="/deals/img/p/1005009205371232.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4CqjCd5" target="_blank" rel="sponsored nofollow noopener" data-deal="סוללת גיבוי מגנטית Qi2 לאייפון">סוללת גיבוי מגנטית Qi2 לאייפון</a></h2>
+<p class="price"><b>110 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 94.3% ביקורות חיוביות, יותר מ-900 נמכרו, נצמדת לגב האייפון וטוענת בלי כבל, יש גם יציאת USB-C</p><p>⚠️ שימו לב: המגנט מתאים לאייפון 12 ומעלה. לאנדרואיד צריך כיסוי מגנטי.</p></details>
+</div></article><article class="card" id="d-1005006904646242" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="11" data-q="עכבר אלחוטי נטען ושקט גאדג׳טים ergonomic wireless gaming mouse rgb backlight usb compatible rechargeable silent backlit mouse for laptop pc - silent gaming mic">
+<div class="photo"><img src="/deals/img/p/1005006904646242.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3wU1kan" target="_blank" rel="sponsored nofollow noopener" data-deal="עכבר אלחוטי נטען ושקט">עכבר אלחוטי נטען ושקט</a></h2>
+<p class="price"><b>11 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-7,400 נמכרו, לחיצות שקטות, בלוטות׳ וגם מקלט USB, נטען בכבל</p><p>⚠️ שימו לב: מתאים לעבודה ולמשחקים קלילים, לא לעכבר גיימינג תחרותי.</p></details>
+</div></article><article class="card" id="d-1005008145015100" data-t="כלים" data-g="tools" data-il="" data-price="33" data-q="ערכת מלחם דיגיטלי 100w כלים 100w digital electric soldering iron kit set 220v temperature adjustable welding tool ceramic heater soldering tips rework">
+<div class="photo"><img src="/deals/img/p/1005008145015100.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3yGW7UR" target="_blank" rel="sponsored nofollow noopener" data-deal="ערכת מלחם דיגיטלי 100W">ערכת מלחם דיגיטלי 100W</a></h2>
+<p class="price"><b>33 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-1,100 נמכרו, בקרת טמפרטורה עם מסך, מתחמם מהר, כולל ראשים ובדיל</p><p>⚠️ שימו לב: לבחור תקע EU. עובדים בחדר מאוורר ומניחים את המלחם על המעמד.</p></details>
+</div></article><article class="card" id="d-1005012977991264" data-t="לרכב" data-g="car" data-il="" data-price="14" data-q="רשת אחסון לרכב לרכב car trunk mesh organizer car tail storage net seat back pocket universal trunk bag auto magic tape network interior accessories">
+<div class="photo"><img src="/deals/img/p/1005012977991264.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3Lwkr2L" target="_blank" rel="sponsored nofollow noopener" data-deal="רשת אחסון לרכב">רשת אחסון לרכב</a></h2>
+<p class="price"><b>14 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-4,600 נמכרו, מחזיקה בקבוקים ושקיות בתא המטען או מאחורי המושב, לא מתגלגלים יותר</p><p>⚠️ שימו לב: לבדוק מידות בעמוד ואיך מתחברת ברכב שלכם.</p></details>
+</div></article><article class="card" id="d-1005006424215424" data-t="כלים" data-g="tools" data-il="" data-price="53" data-q="כלי רב תכליתי 24 ב-1 עם נרתיק כלים multitool 24 in 1 multi tool plier wire stripper folding pliers outdoor camping portable folding pocket pliers knife hiking">
+<div class="photo"><img src="/deals/img/p/1005006424215424.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3I3Hapd" target="_blank" rel="sponsored nofollow noopener" data-deal="כלי רב תכליתי 24 ב-1 עם נרתיק">כלי רב תכליתי 24 ב-1 עם נרתיק</a></h2>
+<p class="price"><b>53 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 94.5% ביקורות חיוביות, יותר מ-500 נמכרו, פלאייר, חותך חוטים, מברגים וביטים, כלי אחד לרכב ולטיולים</p><p>⚠️ שימו לב: 94.5% ביקורות חיוביות. זה כלי לתיקונים קטנים, לא תחליף לארגז כלים.</p></details>
+</div></article><article class="card" id="d-1005007668096160" data-t="על האש" data-g="field" data-il="" data-price="100" data-q="מדחום בשר אלחוטי thermopro tp904 על האש thermopro tp904 bluetooth-connected app wireless 135m dual probes digital meat thermometer, kitchen thermometer with alarm timer">
+<div class="photo"><img src="/deals/img/p/1005007668096160.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3mb2qdd" target="_blank" rel="sponsored nofollow noopener" data-deal="מדחום בשר אלחוטי ThermoPro TP904">מדחום בשר אלחוטי ThermoPro TP904</a></h2>
+<p class="price"><b>100 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98.9% ביקורות חיוביות, יותר מ-300 נמכרו, שני חיישנים ואפליקציה, רואים בטלפון מתי הבשר מוכן בלי לעמוד ליד המנגל</p><p>⚠️ שימו לב: הטווח של 135 מטר הוא מה שהיצרן כותב, בפועל עם קירות זה פחות.</p></details>
+</div></article><article class="card" id="d-1005008248098577" data-t="יומיומי" data-g="gadget" data-il="" data-price="9" data-q="ארנק כרטיסים דק עם חסימת rfid יומיומי rfid anti blocking smart id bank credit card holder wallet metal thin slim men women pop up minimalist metal cardholder case">
+<div class="photo"><img src="/deals/img/p/1005008248098577.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3fqlVB5" target="_blank" rel="sponsored nofollow noopener" data-deal="ארנק כרטיסים דק עם חסימת RFID">ארנק כרטיסים דק עם חסימת RFID</a></h2>
+<p class="price"><b>9 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-3,400 נמכרו, לוחצים והכרטיסים יוצאים בשורה, דק מספיק לכיס קדמי</p><p>⚠️ שימו לב: נכנסים בערך 4 עד 6 כרטיסים, לא מתאים למי שמחזיק הרבה שטרות.</p></details>
+</div></article><article class="card" id="d-1005011587258573" data-t="לרכב" data-g="car" data-il="" data-price="14" data-q="זוג חוסמי רווח בין המושב לקונסולה לרכב 2pcs car seat gap filler leak proof crevice storage organizer universal fit between seats console auto interior accessories">
+<div class="photo"><img src="/deals/img/p/1005011587258573.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4aSHDkf" target="_blank" rel="sponsored nofollow noopener" data-deal="זוג חוסמי רווח בין המושב לקונסולה">זוג חוסמי רווח בין המושב לקונסולה</a></h2>
+<p class="price"><b>14 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,400 נמכרו, הטלפון והמפתחות לא נופלים יותר לחור שליד המושב</p><p>⚠️ שימו לב: מתאים לרוב הרכבים, אבל לבדוק שלא מפריע לחגורת הבטיחות אצלכם.</p></details>
+</div></article><article class="card" id="d-1005007168889184" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="154" data-q="מקלדת מכנית ajazz ak820 גאדג׳טים ajazz ak820 and ak820pro mechanical gaming keyboard 75% layout pbt oem keycap rgb backlight full key anti-ghosting type-c">
+<div class="photo"><img src="/deals/img/p/1005007168889184.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c33lND27" target="_blank" rel="sponsored nofollow noopener" data-deal="מקלדת מכנית AJAZZ AK820">מקלדת מכנית AJAZZ AK820</a></h2>
+<p class="price"><b>154 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: אלחוטית ובחוטית, גוף גאסקט שקט ותאורה, יותר מ-8,900 נמכרו</p><p>⚠️ שימו לב: פריסה באנגלית בלבד, בלי אותיות בעברית על המקשים. המחיר לגרסה הזולה, ה-Pro עולה יותר.</p></details>
+</div></article><article class="card" id="d-1005008509773408" data-t="כלים" data-g="tools" data-il="" data-price="386" data-q="מצלמה תרמית tooltop et14c כלים tooltop et14c 2.8inch thermal imager 25hz home thermal imaging camera isr240x240 thermography with stand electrical fault detect">
+<div class="photo"><img src="/deals/img/p/1005008509773408.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2x0AVMT" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמה תרמית TOOLTOP ET14C">מצלמה תרמית TOOLTOP ET14C</a></h2>
+<p class="price"><b>386 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 96.5% ביקורות חיוביות, יותר מ-900 נמכרו, מראה נזילות, קצרים ובידוד חלש לפי חום</p><p>⚠️ שימו לב: מתאימה לבית ולרכב, לא מחליפה מצלמה תרמית מקצועית. מעל 75$ להזמנה מתווסף מע״מ בקופה.</p></details>
+</div></article><article class="card" id="d-1005010285556261" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="79" data-q="שעון חכם amoled עם שיחות בבלוטות׳ גאדג׳טים 2026 new 1000 mah smart watch men women 1.85“hd amoled gps track full touch screen ip68 waterproof bluetooth call smartwatch man">
+<div class="photo"><img src="/deals/img/p/1005010285556261.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4eokzfv" target="_blank" rel="sponsored nofollow noopener" data-deal="שעון חכם AMOLED עם שיחות בבלוטות׳">שעון חכם AMOLED עם שיחות בבלוטות׳</a></h2>
+<p class="price"><b>79 ₪</b></p><p class="sim">דומה בארץ: 199 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-2,000 נמכרו, מסך 1.85 אינץ׳, סוללה 1000mAh ועמידות למים IP68 לפי היצרן</p><p>⚠️ שימו לב: זה דגם בלי מותג מוכר, לא שיאומי, ובלי אחריות של יבואן בארץ. השיחות עוברות דרך הטלפון.</p></details>
+</div></article><article class="card" id="d-1005010378966950" data-t="כלים" data-g="tools" data-il="" data-price="56" data-q="רב מודד חכם נטען njty t3 כלים upgrade t3 digital multimeter 4000 counts true rms auto-ranging ac dc voltage resistance continuity ncv typec rechargeable meter">
+<div class="photo"><img src="/deals/img/p/1005010378966950.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4nQSq7z" target="_blank" rel="sponsored nofollow noopener" data-deal="רב מודד חכם נטען NJTY T3">רב מודד חכם נטען NJTY T3</a></h2>
+<p class="price"><b>56 ₪</b></p><p class="sim">דומה בארץ: 79 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, יותר מ-7,000 נמכרו, מזהה לבד מה מודדים, נטען ב-USB-C ויש בו פנס</p><p>⚠️ שימו לב: מתאים לבית, לרכב ולתחביבים. עבודה בלוח חשמל משאירים לחשמלאי.</p></details>
+</div></article><article class="card" id="d-1005010579452804" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="59" data-q="אוזניות baseus ep10 עם ביטול רעשים גאדג׳טים baseus bass ep10 nc -43db noise cancelling anc true wireless earbuds bluetooth 6.0 in-ear wireless earphones 4-mics enc ear buds">
+<div class="photo"><img src="/deals/img/p/1005010579452804.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4p8w387" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות Baseus EP10 עם ביטול רעשים">אוזניות Baseus EP10 עם ביטול רעשים</a></h2>
+<p class="price"><b>59 ₪</b></p><p class="sim">דומה בארץ: מ-129 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 96.8% ביקורות חיוביות, יותר מ-18,000 נמכרו, ביטול רעשים אקטיבי, 4 מיקרופונים ובלוטות׳ 6.0</p><p>⚠️ שימו לב: אין אחריות של יבואן בארץ. ביטול הרעשים טוב למחיר, לא ברמה של אוזניות יקרות.</p></details>
+</div></article><article class="card" id="d-1005008909036157" data-t="כלים" data-g="tools" data-il="" data-price="140" data-q="מפתח רטיטה אלחוטי עם סוללה כלים 2 in 1 brushless cordless wrench led light adapt to makita battery 21v brushless electric impact wrench 1/2inch power tools">
+<div class="photo"><img src="/deals/img/p/1005008909036157.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3LQ4pan" target="_blank" rel="sponsored nofollow noopener" data-deal="מפתח רטיטה אלחוטי עם סוללה">מפתח רטיטה אלחוטי עם סוללה</a></h2>
+<p class="price"><b>140 ₪</b></p><p class="sim">דומה בארץ: מ-359 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר לאפשרות הזולה.</p><p>✅ למה בחרנו: 98% ביקורות חיוביות, מנוע בלי פחמים, מתאים לסוללות של מקיטה ומשמש גם כמברגה</p><p>⚠️ שימו לב: המחיר לאפשרות עם סוללה אחת (one battery). יש גם גוף בלבד בכ-110 ₪ למי שכבר יש סוללות מקיטה. לבדוק שמטען כלול.</p></details>
+</div></article><article class="card" id="d-1005006860883359" data-t="כלים" data-g="tools" data-il="" data-price="19" data-q="סט מפתחות בוקסות 12 חלקים כלים homefish 12 pcs wrench socket set repair tool kit universal for motorcycle bicycle car boat auto hardware tools">
+<div class="photo"><img src="/deals/img/p/1005006860883359.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3dv3udt" target="_blank" rel="sponsored nofollow noopener" data-deal="סט מפתחות בוקסות 12 חלקים">סט מפתחות בוקסות 12 חלקים</a></h2>
+<p class="price"><b>19 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-5,900 נמכרו, ראצ׳ט ובוקסות בנרתיק</p><p>⚠️ מתאים לאופניים, לאופנוע ולתיקונים קלים. לבדוק בתמונות את המידות שכלולות.</p></details>
+</div></article><article class="card" id="d-1005007169798612" data-t="חורף" data-g="field" data-il="" data-price="51" data-q="וסט מחומם usb חורף men&#x27;s 20-zone heated vest electric graphene jacket usb heating sportswear for camping - warm heated coat for cold weather">
+<div class="photo"><img src="/deals/img/p/1005007169798612.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3esKC9p" target="_blank" rel="sponsored nofollow noopener" data-deal="וסט מחומם USB">וסט מחומם USB</a></h2>
+<p class="price"><b>51 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-5,000 נמכרו, כמה עוצמות חימום</p><p>⚠️ המחיר לגרסה עם הכי מעט אזורי חימום. עובד עם פאוור בנק, לבדוק אם כלול באפשרות שבוחרים, ולבדוק טבלת מידות.</p></details>
+</div></article><article class="card" id="d-1005006863774678" data-t="טיפוח" data-g="care" data-il="" data-price="28" data-q="ערכת טיפוח kemei 4 ב-1 טיפוח kemei 4 in 1 trimmer for men electric nose and ear trimmer rechargeable trimmer for hair beard nose and ear cleaner grooming set">
+<div class="photo"><img src="/deals/img/p/1005006863774678.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4aEOVXh" target="_blank" rel="sponsored nofollow noopener" data-deal="ערכת טיפוח Kemei 4 ב-1">ערכת טיפוח Kemei 4 ב-1</a></h2>
+<p class="price"><b>28 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-10,000 נמכרו, ראשים לאף, לאוזניים, לזקן ולגבות</p><p>⚠️ מעליאקספרס אין אחריות של יבואן בארץ. נטען ב-USB.</p></details>
+</div></article><article class="card" id="d-1005007014340536" data-t="רכב" data-g="car" data-il="" data-price="9" data-q="מעמד מגנטי לטלפון לפתח האוורור רכב magnetic car phone holder air vent clip mount 360 rotation mobile bracket gps cell phone stand in car for iphone samsung huawei">
+<div class="photo"><img src="/deals/img/p/1005007014340536.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3RhlX1V" target="_blank" rel="sponsored nofollow noopener" data-deal="מעמד מגנטי לטלפון לפתח האוורור">מעמד מגנטי לטלפון לפתח האוורור</a></h2>
+<p class="price"><b>9 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, כמעט 10,000 נמכרו, מסתובב 360 מעלות</p><p>⚠️ מדביקים לוחית מתכת לטלפון או לכיסוי. לא מתאים לכל סוגי פתחי האוורור.</p></details>
+</div></article><article class="card" id="d-1005010762405267" data-t="שטח" data-g="field" data-il="" data-price="11" data-q="סט פנסים לאופניים, קדמי ואחורי שטח usb rechargeable bicycle lights bike safety warning lamp outdoor waterproof cycling flashlight for mountain and road bikes">
+<div class="photo"><img src="/deals/img/p/1005010762405267.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3VjllgF" target="_blank" rel="sponsored nofollow noopener" data-deal="סט פנסים לאופניים, קדמי ואחורי">סט פנסים לאופניים, קדמי ואחורי</a></h2>
+<p class="price"><b>11 ₪</b></p><p class="sim">דומה בארץ: מ-28 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 95.2% ביקורות חיוביות, יותר מ-2,800 נמכרו, נטען ב-USB</p><p>⚠️ יש סט של 1, 2 או 3, המחיר לסט הזול. לבדוק מה בדיוק כלול לפני התשלום.</p></details>
+</div></article><article class="card" id="d-1005010285535355" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="77" data-q="אוזניות qcy t13 עם ביטול רעשים גאדג׳טים qcy t13 anc earphone bluetooth 5.3 active noise cancellation wireless headphone 4 mics enc tws earbuds 0.068s low latency 30hrs">
+<div class="photo"><img src="/deals/img/p/1005010285535355.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c43jlIkP" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות QCY T13 עם ביטול רעשים">אוזניות QCY T13 עם ביטול רעשים</a></h2>
+<p class="price"><b>77 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-4,800 נמכרו, ביטול רעשים אקטיבי ובלוטות׳ 5.3</p><p>⚠️ אין אחריות של יבואן בארץ. ביטול הרעשים בסיסי, לא ברמה של אוזניות יקרות.</p></details>
+</div></article><article class="card" id="d-1005006966239894" data-t="כלים" data-g="tools" data-il="" data-price="47" data-q="מברגה חשמלית מדויקת עם ביטים כלים 6 in 1 precision electric screwdriver sets power tools rechargeable magnetic mini small bits for xiaomi mobile cell phone repair">
+<div class="photo"><img src="/deals/img/p/1005006966239894.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3bx27Kn" target="_blank" rel="sponsored nofollow noopener" data-deal="מברגה חשמלית מדויקת עם ביטים">מברגה חשמלית מדויקת עם ביטים</a></h2>
+<p class="price"><b>47 ₪</b></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-4,000 נמכרו, נטענת ומגנטית</p><p>⚠️ זו מברגה קטנה לאלקטרוניקה, משקפיים וצעצועים, לא לקידוח או לרהיטים.</p></details>
+</div></article><article class="card" id="d-1005009874279172" data-t="שטח" data-g="field" data-il="" data-price="12" data-q="פנס טקטי נטען עם זום שטח htmck ultra bright  flashlight type-c rechargeable long-range zoom tactical torch for outdoor emergency camping fishing">
+<div class="photo"><img src="/deals/img/p/1005009874279172.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c32x7Omj" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס טקטי נטען עם זום">פנס טקטי נטען עם זום</a></h2>
+<p class="price"><b>12 ₪</b></p><p class="sim">דומה בארץ: מ-50 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-18,000 נמכרו, נטען ב-USB-C</p><p>⚠️ מספר הלומן שהיצרן כותב גבוה ממה שתקבלו בפועל. המחיר לדגם הבסיסי.</p></details>
+</div></article><article class="card" id="d-1005008932506726" data-t="כושר" data-g="care" data-il="" data-price="12" data-q="אקדח עיסוי מיני כושר new usb mini massage gun fascia machine muscle relaxation vibrating gun rod massage fitness equipment neck grab fascia gun">
+<div class="photo"><img src="/deals/img/p/1005008932506726.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4o9d2UR" target="_blank" rel="sponsored nofollow noopener" data-deal="אקדח עיסוי מיני">אקדח עיסוי מיני</a></h2>
+<p class="price"><b>12 ₪</b></p><p class="sim">דומה בארץ: מ-69 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-2,300 נמכרו, קטן ונכנס לתיק</p><p>⚠️ זה דגם מיני, חלש יותר מאקדח עיסוי מלא. מתאים לצוואר ולכתפיים.</p></details>
+</div></article><article class="card" id="d-1005008715958124" data-t="כלים" data-g="tools" data-il="" data-price="40" data-q="קליבר דיגיטלי 150 מ״מ כלים digital caliper, upgraded 150mm/6 inch stainless steel vernier gauge with large lcd, precision measuring tool for diy household">
+<div class="photo"><img src="/deals/img/p/1005008715958124.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3zn9q0X" target="_blank" rel="sponsored nofollow noopener" data-deal="קליבר דיגיטלי 150 מ״מ">קליבר דיגיטלי 150 מ״מ</a></h2>
+<p class="price"><b>40 ₪</b></p><p class="sim">דומה בארץ: מ-100 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-2,900 נמכרו, מסך דיגיטלי ונעילת מדידה</p><p>⚠️ יש כמה אפשרויות ברשימה, המחיר לזולה. לבדוק שבוחרים את הגרסה שבתמונה.</p></details>
+</div></article><article class="card" id="d-1005009045147727" data-t="שטח" data-g="field" data-il="" data-price="12" data-q="נורת קמפינג נטענת עם וו שטח portable outdoor bbq camping lights usb rechargeable lamp led emergency bulb hook high power tents lantern night lights bulb">
+<div class="photo"><img src="/deals/img/p/1005009045147727.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3bXIbVd" target="_blank" rel="sponsored nofollow noopener" data-deal="נורת קמפינג נטענת עם וו">נורת קמפינג נטענת עם וו</a></h2>
+<p class="price"><b>12 ₪</b></p><p class="sim">דומה בארץ: מ-38 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-14,000 נמכרו, תולים על וו</p><p>⚠️ יש כמה עוצמות, המחיר לגרסה הבסיסית. מתאים גם כתאורת חירום בהפסקת חשמל.</p></details>
+</div></article><article class="card" id="d-1005005768360349" data-t="רכב" data-g="car" data-il="" data-price="110" data-q="קומפרסור אלחוטי נטען carsun רכב carsun rechargeable air pump tire inflator portable compressor digital cordless car tyre inflator for motocycle bicycle balls">
+<div class="photo"><img src="/deals/img/p/1005005768360349.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3vP5qCj" target="_blank" rel="sponsored nofollow noopener" data-deal="קומפרסור אלחוטי נטען CARSUN">קומפרסור אלחוטי נטען CARSUN</a></h2>
+<p class="price"><b>110 ₪</b></p><p class="sim">דומה בארץ: מ-173 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות שבתמונה.</p><p>✅ 96% ביקורות חיוביות, יותר מ-4,000 נמכרו, נעצר לבד בלחץ שבוחרים</p><p>⚠️ מתאים לצמיגי רכב, אופניים וכדורים. לצמיג ריק לגמרי של ג׳יפ זה ייקח כמה דקות.</p></details>
+</div></article><article class="card" id="d-1005006437012706" data-t="כלים" data-g="tools" data-il="" data-price="58" data-q="מד מרחק לייזר מיני 30 מטר כלים mini laser rangefinder 30m high precision measurement laser distance 24g usb rechargeable handheld distance meter smart portable">
+<div class="photo"><img src="/deals/img/p/1005006437012706.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3b8tJnl" target="_blank" rel="sponsored nofollow noopener" data-deal="מד מרחק לייזר מיני 30 מטר">מד מרחק לייזר מיני 30 מטר</a></h2>
+<p class="price"><b>58 ₪</b></p><p class="sim">דומה בארץ: מ-148 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות שבתמונה.</p><p>✅ 96% ביקורות חיוביות, שוקל 25 גרם ונטען ב-USB</p><p>⚠️ טווח 30 מטר, בחוץ באור שמש חזק הנקודה קשה לראות.</p></details>
+</div></article><article class="card" id="d-1005008909072040" data-t="גאדג׳טים" data-g="gadget" data-il="" data-price="58" data-q="מפוח טורבו נטען למחשב ולרכב גאדג׳טים turbo jet fan high speed vacuum mini electric air duster rechargeable cleaner for pc keyboard car dust snow leaf blower 4-gear">
+<div class="photo"><img src="/deals/img/p/1005008909072040.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c33d2CLt" target="_blank" rel="sponsored nofollow noopener" data-deal="מפוח טורבו נטען למחשב ולרכב">מפוח טורבו נטען למחשב ולרכב</a></h2>
+<p class="price"><b>58 ₪</b></p><p class="sim">דומה בארץ: 178 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות שבתמונה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-3,000 נמכרו, מגיע עם 6 אביזרים</p><p>⚠️ 53 ₪ לגרסה עם 6 אביזרים, הגרסה עם 7 עולה כ-25 ₪ יותר. רועש כמו פן.</p></details>
+</div></article><article class="card" id="d-1005007129340508" data-t="טיפוח" data-g="care" data-il="" data-price="38" data-q="מכונת תספורת kemei km-2299 אלחוטית טיפוח kemei 2299 cordless hair clipper for men usb rechargeable electric trimmer km-2299 professional hair cutting machine">
+<div class="photo"><img src="/deals/img/p/1005007129340508.webp" alt="" width="480" height="480" loading="lazy"><span class="save">חוסכים 140 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3jVyYrl" target="_blank" rel="sponsored nofollow noopener" data-deal="מכונת תספורת Kemei KM-2299 אלחוטית">מכונת תספורת Kemei KM-2299 אלחוטית</a></h2>
+<p class="price"><b>38 ₪</b> <s>178 ₪</s></p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-14,000 נמכרו</p><p>⚠️ המחיר לצבע שחור. בארץ קונים מיבואן רשמי עם אחריות, מעליאקספרס אין אחריות מקומית.</p></details>
+</div></article><article class="card" id="d-1005013357971214" data-t="שטח" data-g="field" data-il="" data-price="18" data-q="פנס ראש נטען שנתלה על האוזן שטח 2025 ear clip headlamp– bright led headlight, rechargeable waterproof head flashlight for fishing hiking running cycling outdoor">
+<div class="photo"><img src="/deals/img/p/1005013357971214.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2yETNhH" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס ראש נטען שנתלה על האוזן">פנס ראש נטען שנתלה על האוזן</a></h2>
+<p class="price"><b>18 ₪</b></p><p class="sim">דומה בארץ: מ-46 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ 98% ביקורות חיוביות, יותר מ-15,000 נמכרו</p><p>⚠️ נתלה על האוזן או נצמד לכובע, אין רצועת ראש רגילה. המחיר לדגם 6818A.</p></details>
+</div></article><article class="card" id="d-1005008764004435" data-t="לרכב ולטיולים" data-g="car" data-il="" data-price="41" data-q="תרמוס נירוסטה tyeso 600 מ״ל לרכב ולטיולים tyeso thermos bottle car insulated flask water tumbler for outdoor sports travel vacuum flasks stainless steel thermal cup">
+<div class="photo"><img src="/deals/img/p/1005008764004435.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4pyop43" target="_blank" rel="sponsored nofollow noopener" data-deal="תרמוס נירוסטה TYESO 600 מ״ל">תרמוס נירוסטה TYESO 600 מ״ל</a></h2>
+<p class="price"><b>41 ₪</b></p><p class="sim">דומה בארץ: 70 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מותג TYESO, 97% ביקורות חיוביות, יותר מ-3,500 נמכרו</p><p>⚠️ המחיר לגודל 600 מ״ל. 750 מ״ל ומעלה עולים יותר.</p></details>
+</div></article><article class="card" id="d-1005011862988163" data-t="רכב" data-g="car" data-il="" data-price="40" data-q="מתאם carplay אלחוטי לרכב רכב (2026 upgraded) wireless carplay adapter for apple iphone＆android, small size,plug and play,fast and stable connection wireless">
+<div class="photo"><img src="/deals/img/p/1005011862988163.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3eCwAV5" target="_blank" rel="sponsored nofollow noopener" data-deal="מתאם CarPlay אלחוטי לרכב">מתאם CarPlay אלחוטי לרכב</a></h2>
+<p class="price"><b>40 ₪</b></p><p class="sim">דומה בארץ: מ-70 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ יותר מ-29,000 נמכרו, נכנס ל-USB ומתחבר לבד כשנכנסים לרכב</p><p>⚠️ מתאים רק לרכב שכבר יש בו CarPlay עם כבל, הוא הופך אותו לאלחוטי. הדירוג 90%, נמוך מהרגיל אצלנו. ל-Android Auto המוכר לא מבטיח בבירור, לבעלי אנדרואיד לבדוק לפני.</p></details>
+</div></article><article class="card" id="d-1005006025572712" data-t="כלי עבודה" data-g="tools" data-il="" data-price="118" data-q="מברגה חשמלית worx 4v (wx240) כלי עבודה worx 4v mini electrical screwdriver set wx242 wx241 wx240 smart cordless electric screwdrivers usb rechargeable hand drill tools">
+<div class="photo"><img src="/deals/img/p/1005006025572712.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c33Ba0Rl" target="_blank" rel="sponsored nofollow noopener" data-deal="מברגה חשמלית WORX 4V (WX240)">מברגה חשמלית WORX 4V (WX240)</a></h2>
+<p class="price"><b>118 ₪</b></p><p class="sim">דומה בארץ: 159 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר למצטרפים חדשים לעליאקספרס.</p><p>✅ מותג WORX, דירוג 4.9, יותר מ-10,000 נמכרו</p><p>⚠️ המחיר לדגם WX240. דגם WX242 עולה 107 ₪.</p></details>
+</div></article><article class="card" id="d-1005009457140096" data-t="לרכב" data-g="car" data-il="" data-price="201" data-q="בוסטר התנעה + מדחס אוויר + פאוור בנק לרכב paiviroku 4-in-1 car jump starter with air compressor 5000apeak auto battery booster 150psi air pump power bank tire inflator">
+<div class="photo"><img src="/deals/img/p/1005009457140096.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4qmmjYT" target="_blank" rel="sponsored nofollow noopener" data-deal="בוסטר התנעה + מדחס אוויר + פאוור בנק">בוסטר התנעה + מדחס אוויר + פאוור בנק</a></h2>
+<p class="price"><b>201 ₪</b></p><p class="sim">דומה בארץ: מ-379 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר למצטרפים חדשים לעליאקספרס.</p><p>✅ דירוג 4.7, יותר מ-5,000 נמכרו</p><p>⚠️ המחיר לדגם הבסיסי QY03. לבדוק שמתאים לנפח המנוע.</p></details>
+</div></article><article class="card" id="d-1005008473390703" data-t="לרכב" data-g="car" data-il="" data-price="269" data-q="מצלמת דרך ddpai z50 pro, 4k קדימה + אחורית לרכב ddpai dash cam z50 pro 4k hdr + 1080p car dvr night vision wi-fi 6 gps adas 24h parking monitor front and rear camera dashcam">
+<div class="photo"><img src="/deals/img/p/1005008473390703.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c2QcPpAP" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת דרך DDPAI Z50 Pro, 4K קדימה + אחורית">מצלמת דרך DDPAI Z50 Pro, 4K קדימה + אחורית</a></h2>
+<p class="price"><b>269 ₪</b></p><p class="sim">דומה בארץ: 759 ₪</p>
+<p class="proof">נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר למצטרפים חדשים לעליאקספרס.</p><p>✅ דירוג 4.8, יותר מ-3,000 נמכרו</p><p>⚠️ בוחרים 2-Channel כדי לקבל גם מצלמה אחורית. כרטיס זיכרון לא כלול.</p></details>
+</div></article><article class="card" id="d-1005013457539376" data-t="גאדג׳טים" data-g="gadget" data-il="1" data-price="580" data-q="ראוטר xiaomi mi router ax9000 גאדג׳טים xiaomi mi router ax9000 tri band wifi 6 gaming router 8354mbps qualcomm quad core 12 antennas 2.5g wan port usb 3.0 mesh support rgb light eu version">
+<div class="photo"><img src="/deals/img/p/1005013457539376.webp" alt="" width="480" height="480" loading="lazy"><span class="save">חוסכים 330 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3pBDIsZ" target="_blank" rel="sponsored nofollow noopener" data-deal="ראוטר Xiaomi Mi Router AX9000">ראוטר Xiaomi Mi Router AX9000</a></h2>
+<p class="price"><b>580 ₪</b> <s>מ-910 ₪</s></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ ראוטר WiFi 6 תלת ערוצי לבית גדול או לגיימינג, עם 12 אנטנות. 100.0% ביקורות חיוביות, 41 נמכרו בחודש האחרון</p><p>⚠️ בודקים שמגיע עם ספק כוח לשקע ישראלי, לפי העמוד.</p></details>
+</div></article><article class="card" id="d-1005013499062239" data-t="סלולר" data-g="gadget" data-il="1" data-price="2011" data-q="xiaomi poco f7 pro 12gb/512gb סלולר xiaomi poco f7 pro 5g smartphone 12gb 512gb snapdragon 8 gen 3 6.67 inch 2k flow amoled 120hz 50mp ois camera 6000mah battery 90w hypercharge nfc ip68 dual sim blue">
+<div class="photo"><img src="/deals/img/p/1005013499062239.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4UqQ9cz" target="_blank" rel="sponsored nofollow noopener" data-deal="Xiaomi POCO F7 Pro 12GB/512GB">Xiaomi POCO F7 Pro 12GB/512GB</a></h2>
+<p class="price"><b>2,011 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מעבד Snapdragon 8 Gen 3 ומסך 2K, הגרסה עם 512GB. 100.0% ביקורות חיוביות, 2 נמכרו בחודש האחרון</p><p>⚠️ מוכר ישראלי עם מעט מכירות עד עכשיו. בודקים בעמוד מי נותן אחריות ולכמה זמן.</p></details>
+</div></article><article class="card" id="d-1005013470798592" data-t="בית חכם" data-g="gadget" data-il="1" data-price="133" data-q="מצלמת אבטחה xiaomi c302, 2k מסתובבת 360 בית חכם xiaomi smart camera c302 2k wireless security camera 3mp 360 degree pan tilt ai human and pet tracking ir night vision two way audio privacy mode wifi 6 ip camera">
+<div class="photo"><img src="/deals/img/p/1005013470798592.webp" alt="" width="480" height="480" loading="lazy"><span class="save">חוסכים 76 ₪</span></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c38Kcst6" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת אבטחה Xiaomi C302, 2K מסתובבת 360">מצלמת אבטחה Xiaomi C302, 2K מסתובבת 360</a></h2>
+<p class="price"><b>133 ₪</b> <s>מ-209 ₪</s></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מצלמה מסתובבת לבית או למשרד, ראיית לילה וזיהוי תנועה. 96.7% ביקורות חיוביות, 116 נמכרו בחודש האחרון</p><p>⚠️ עובדת דרך אפליקציה ו-WiFi. מיועדת לתוך הבית.</p></details>
+</div></article><article class="card" id="d-1005013497000294" data-t="בית חכם" data-g="gadget" data-il="1" data-price="99" data-q="מצלמת אבטחה xiaomi c100, 2k בית חכם xiaomi smart camera c100 2k wireless security camera 3mp 128 degree wide angle color night vision ai human detection privacy shutter two way audio indoor ip camera">
+<div class="photo"><img src="/deals/img/p/1005013497000294.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3zmRrPi" target="_blank" rel="sponsored nofollow noopener" data-deal="מצלמת אבטחה Xiaomi C100, 2K">מצלמת אבטחה Xiaomi C100, 2K</a></h2>
+<p class="price"><b>99 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מצלמה קטנה וזולה לבית, ראיית לילה וזיהוי תנועה. 100.0% ביקורות חיוביות, 22 נמכרו בחודש האחרון</p><p>⚠️ זווית קבועה, לא מסתובבת. בארץ אותו דגם במחיר דומה, היתרון הוא משלוח מישראל.</p></details>
+</div></article><article class="card" id="d-1005013393663093" data-t="גאדג׳טים" data-g="gadget" data-il="1" data-price="277" data-q="אוזניות xiaomi buds 5 עם ביטול רעשים גאדג׳טים xiaomi buds 5 true wireless earbuds bluetooth 5.4 active noise cancelling aptx spatial audio ai wind noise reduction 39h battery ip54">
+<div class="photo"><img src="/deals/img/p/1005013393663093.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4NdxFuc" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות Xiaomi Buds 5 עם ביטול רעשים">אוזניות Xiaomi Buds 5 עם ביטול רעשים</a></h2>
+<p class="price"><b>277 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ ביטול רעשים אקטיבי ובלוטות׳ 5.4. 10 נמכרו בחודש האחרון</p><p>⚠️ בארץ אותו דגם במחיר קרוב, היתרון הוא משלוח מישראל.</p></details>
+</div></article><article class="card" id="d-1005013406094725" data-t="גאדג׳טים" data-g="gadget" data-il="1" data-price="471" data-q="אוזניות פתוחות xiaomi openwear stereo pro גאדג׳טים xiaomi openwear stereo pro open-ear wireless earbuds, bluetooth 5.4, hybrid multi-driver hi-fi sound, anti-leakage, head-tracking spatial audio, lhdc 96khz, harman eq, 45h battery, ip54">
+<div class="photo"><img src="/deals/img/p/1005013406094725.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3XhHw4o" target="_blank" rel="sponsored nofollow noopener" data-deal="אוזניות פתוחות Xiaomi OpenWear Stereo Pro">אוזניות פתוחות Xiaomi OpenWear Stereo Pro</a></h2>
+<p class="price"><b>471 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ אוזניות שלא נכנסות לאוזן, שומעים גם את הסביבה, טוב לריצה ולרכיבה. 2 נמכרו בחודש האחרון</p><p>⚠️ בארץ אותו דגם במחיר דומה. מעט מכירות עד עכשיו.</p></details>
+</div></article><article class="card" id="d-1005013457857017" data-t="גאדג׳טים" data-g="gadget" data-il="1" data-price="200" data-q="רמקול xiaomi sound outdoor 30w גאדג׳טים xiaomi sound outdoor 30w portable bluetooth speaker ip67 waterproof deep bass 12h battery tws stereo pairing bluetooth 5.4 built in mic outdoor wireless speaker">
+<div class="photo"><img src="/deals/img/p/1005013457857017.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3QzuTu8" target="_blank" rel="sponsored nofollow noopener" data-deal="רמקול Xiaomi Sound Outdoor 30W">רמקול Xiaomi Sound Outdoor 30W</a></h2>
+<p class="price"><b>200 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ רמקול נייד עמיד במים לטיולים ולמנגל. 100.0% ביקורות חיוביות, 9 נמכרו בחודש האחרון</p><p>⚠️ בארץ אותו דגם במחיר דומה, היתרון הוא משלוח מישראל.</p></details>
+</div></article><article class="card" id="d-1005013470790636" data-t="גאדג׳טים" data-g="gadget" data-il="1" data-price="89" data-q="סוללה ניידת xiaomi 10000mah 22.5w גאדג׳טים xiaomi power bank 10000mah 22.5w lite fast charging portable charger pd qc3.0 usb c and usb a 3 ports charge 3 devices at once low current mode slim external battery">
+<div class="photo"><img src="/deals/img/p/1005013470790636.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c35iP55W" target="_blank" rel="sponsored nofollow noopener" data-deal="סוללה ניידת Xiaomi 10000mAh 22.5W">סוללה ניידת Xiaomi 10000mAh 22.5W</a></h2>
+<p class="price"><b>89 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ טעינה מהירה, USB-C ו-USB רגיל, קטנה לכיס. 100.0% ביקורות חיוביות, 8 נמכרו בחודש האחרון</p><p>⚠️ דגם בסיסי, בלי טעינה אלחוטית.</p></details>
+</div></article><article class="card" id="d-1005011649209657" data-t="תאורה" data-g="field" data-il="1" data-price="129" data-q="זרקור led על חצובה coltura תאורה coltura led flood light tripod kit single dual head 5700k bright white ip65 waterproof adjustable metal stand work lighting">
+<div class="photo"><img src="/deals/img/p/1005011649209657.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3ym8iAT" target="_blank" rel="sponsored nofollow noopener" data-deal="זרקור LED על חצובה COLTURA">זרקור LED על חצובה COLTURA</a></h2>
+<p class="price"><b>129 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ חצובה מתכווננת לעבודה בחוץ ובמחסן. 95.4% ביקורות חיוביות, 37 נמכרו בחודש האחרון</p><p>⚠️ יש גרסה עם ראש בודד וגרסה עם ראש כפול, המחיר לזולה.</p></details>
+</div></article><article class="card" id="d-1005012088526248" data-t="תאורה" data-g="field" data-il="1" data-price="199" data-q="פנס עבודה נטען, ראש כפול 1600 לומן תאורה rechargeable led work light 2x10w 1600lm dual head portable flood light 2x4400mah ip54 waterproof emergency lamp with usb output">
+<div class="photo"><img src="/deals/img/p/1005012088526248.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4qxL0DD" target="_blank" rel="sponsored nofollow noopener" data-deal="פנס עבודה נטען, ראש כפול 1600 לומן">פנס עבודה נטען, ראש כפול 1600 לומן</a></h2>
+<p class="price"><b>199 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ נטען, שני ראשים, 1600 לומן. 95.0% ביקורות חיוביות, 6 נמכרו בחודש האחרון</p><p>⚠️ מעט מכירות וביקורות על הדגם הזה עד עכשיו.</p></details>
+</div></article><article class="card" id="d-1005013559451821" data-t="רכיבה" data-g="gadget" data-il="1" data-price="2260" data-q="אופניים חשמליים מתקפלים extreme classic 20 אינץ׳ רכיבה extreme classic 20 inch folding electric bike 250w motor 48v lithium battery magnesium wheels disc brakes 12-month warranty">
+<div class="photo"><img src="/deals/img/p/1005013559451821.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c4bshSt6" target="_blank" rel="sponsored nofollow noopener" data-deal="אופניים חשמליים מתקפלים EXTREME CLASSIC 20 אינץ׳">אופניים חשמליים מתקפלים EXTREME CLASSIC 20 אינץ׳</a></h2>
+<p class="price"><b>2,260 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מתקפלים, מנוע 250W ו-48V, נשלחים מישראל. 93.0% ביקורות חיוביות, 45 נמכרו בחודש האחרון</p><p>⚠️ מוצר גדול: בודקים בעמוד אחריות, הרכבה ומה כלול. רוכבים עם קסדה ולפי החוק.</p></details>
+</div></article><article class="card" id="d-1005013464233358" data-t="רכיבה" data-g="gadget" data-il="1" data-price="1919" data-q="אופניים חשמליים מתקפלים medusa z7, 20 אינץ׳ רכיבה medusa z7- folding electric bike 350w 48v 10a, 20 inch magnesium wheels, shimano 6-speed, dual disc brakes, color display">
+<div class="photo"><img src="/deals/img/p/1005013464233358.webp" alt="" width="480" height="480" loading="lazy"></div>
+<div class="body"><h2 class="name"><a class="buy" href="https://s.click.aliexpress.com/e/_c3Sr04pw" target="_blank" rel="sponsored nofollow noopener" data-deal="אופניים חשמליים מתקפלים Medusa Z7, 20 אינץ׳">אופניים חשמליים מתקפלים Medusa Z7, 20 אינץ׳</a></h2>
+<p class="price"><b>1,919 ₪</b></p>
+<p class="proof">נשלח מישראל<br>נבדק 27.12</p>
+<span class="cta" aria-hidden="true">לדיל</span>
+<details><summary>מה כדאי לבדוק</summary><p>מחיר רגיל לאפשרות הזולה.</p><p>✅ מתקפלים, מנוע 350W ו-48V. 100.0% ביקורות חיוביות, 7 נמכרו בחודש האחרון</p><p>⚠️ מעט מכירות עד עכשיו. בודקים בעמוד אחריות, הרכבה ומה כלול. רוכבים עם קסדה ולפי החוק.</p></details>
+</div></article></main>
+<p id="empty" hidden>לא מצאנו דיל כזה. אפשר לנסות מילה אחרת או לבחור קטגוריה.</p>
+<div class="after">
+<a id="share" class="share" href="#">שיתוף עם חבר</a>
+<div class="brands"><p class="bh">מותגים עם חנות רשמית <a href="/brands/">לכל המותגים ←</a></p><div class="brow"><a class="bchip" href="/brands/ugreen/" dir="ltr">UGREEN</a><a class="bchip" href="/brands/baseus/" dir="ltr">Baseus</a><a class="bchip" href="/brands/70mai/" dir="ltr">70mai</a><a class="bchip" href="/brands/ddpai/" dir="ltr">DDPAI</a><a class="bchip" href="/brands/qcy/" dir="ltr">QCY</a><a class="bchip" href="/brands/haylou/" dir="ltr">Haylou</a><a class="bchip" href="/brands/ulanzi/" dir="ltr">Ulanzi</a><a class="bchip" href="/brands/vention/" dir="ltr">Vention</a><a class="bchip" href="/brands/joyroom/" dir="ltr">Joyroom</a><a class="bchip" href="/brands/nitecore/" dir="ltr">Nitecore</a><a class="bchip" href="/brands/sofirn/" dir="ltr">Sofirn</a><a class="bchip" href="/brands/ajazz/" dir="ltr">AJAZZ</a><a class="bchip" href="/brands/thermopro/" dir="ltr">ThermoPro</a></div></div>
+<a class="join" href="https://chat.whatsapp.com/LGcSTJL4X9g83Wef4XJM8X" rel="noopener" data-join><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg><span>לקבוצת הוואטסאפ</span></a>
+<footer><p>המחירים נכונים ליום הפרסום ועשויים להשתנות. הקנייה נעשית ישירות מול החנות שבקישור והמוכרים, ואנחנו לא אחראים על המוצרים, המשלוח או השירות. הקישורים הם קישורי שותפים.</p></footer>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const grid = $('#grid'), hero = $('#hero'), q = $('#q'), btn = $('#searchBtn');
+  const cards = [...grid.querySelectorAll('.card')];
+  const chips = [...document.querySelectorAll('.chips button')];
+  let f = 'all';
+
+  function apply() {
+    const t = q.value.trim().toLowerCase();
+    const heroOn = hero.isConnected && f === 'all' && !t;
+    let n = 0;
+    cards.forEach((c) => {
+      const okF = f === 'all' || (f === 'cheap' ? +c.dataset.price <= 20 : f === 'il' ? c.dataset.il === '1' : c.dataset.g === f);
+      const ok = okF && (!t || c.dataset.q.toLowerCase().includes(t));
+      c.hidden = !ok || (heroOn && c.dataset.hero === '1');   // the hero deal is not repeated in the grid
+      if (ok) n++;
+    });
+    hero.hidden = !heroOn;
+    $('#empty').hidden = n > 0;
+  }
+  function pick(b) {
+    f = b.dataset.f;
+    chips.forEach((x) => x.setAttribute('aria-pressed', x === b));
+    apply();
+  }
+
+  chips.forEach((b) => b.addEventListener('click', () => pick(b)));
+  q.addEventListener('input', apply);
+  btn.addEventListener('click', () => {
+    q.hidden = !q.hidden;
+    btn.setAttribute('aria-expanded', !q.hidden);
+    if (q.hidden) { q.value = ''; apply(); } else q.focus();
+  });
+
+  // /deals/?deal=ID puts that deal first in the grid
+  const id = new URLSearchParams(location.search).get('deal');
+  const target = id && document.getElementById('d-' + id);
+  if (target && grid.contains(target)) { grid.prepend(target); hero.remove(); }
+  if (location.hash === '#israel') pick(chips.find((x) => x.dataset.f === 'il'));   // old links to /deals/#israel
+  apply();
+
+  // one DealClick per card click (the link covers the card; details sits above it and opens in place)
+  document.addEventListener('click', (ev) => {
+    const a = ev.target.closest && ev.target.closest('a.buy');
+    if (!a) return;
+    const card = a.closest('.card'), placement = card.classList.contains('hero') ? 'hero' : 'grid';
+    const position = placement === 'hero' ? 1 : cards.filter((c) => !c.hidden).indexOf(card) + 1;
+    if (window.fbq) fbq('trackCustom', 'DealClick', { content_name: a.dataset.deal });
+    if (window.gtag) gtag('event', 'deal_click', { deal_name: a.dataset.deal, price: +card.dataset.price, position, placement });
+  }, true);
+
+  const text = 'דילים שווים מעליאקספרס: ' + location.origin + '/deals/';
+  $('#share').href = 'https://wa.me/?text=' + encodeURIComponent(text);
+})();
+</script></body></html>
